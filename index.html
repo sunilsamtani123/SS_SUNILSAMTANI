@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sunil Samtani - Chartered Accountant Portfolio</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+        }
+
+        header {
+            background: rgba(0, 0, 0, 0.8);
+            color: white;
+            padding: 2rem 0;
+            text-align: center;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            color: #667eea;
+        }
+
+        nav {
+            background: rgba(0, 0, 0, 0.9);
+            padding: 1rem 0;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 1.5rem;
+            transition: color 0.3s ease;
+            font-weight: 500;
+        }
+
+        nav a:hover {
+            color: #667eea;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 2rem auto;
+            padding: 0 20px;
+        }
+
+        section {
+            background: white;
+            margin: 2rem 0;
+            padding: 2rem;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        section h2 {
+            color: #667eea;
+            margin-bottom: 1.5rem;
+            font-size: 2rem;
+            border-bottom: 2px solid #667eea;
+            padding-bottom: 0.5rem;
+        }
+
+        .about-content {
+            line-height: 1.8;
+            font-size: 1.1rem;
+        }
+
+        .about-content p {
+            margin-bottom: 1rem;
+        }
+
+        .info-row {
+            display: grid;
+            grid-template-columns: 200px 1fr;
+            gap: 1rem;
+            margin-bottom: 1.5rem;
+            align-items: start;
+        }
+
+        .info-label {
+            font-weight: 600;
+            color: #667eea;
+        }
+
+        .info-value {
+            color: #333;
+            font-size: 1.1rem;
+        }
+
+        .experience-card {
+            background: #f8f9fa;
+            padding: 1.5rem;
+            border-radius: 8px;
+            border-left: 4px solid #667eea;
+            margin-bottom: 1.5rem;
+        }
+
+        .experience-card h3 {
+            color: #667eea;
+            margin-bottom: 0.5rem;
+            font-size: 1.3rem;
+        }
+
+        .experience-card .company {
+            color: #555;
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+        }
+
+        .experience-card .duration {
+            color: #888;
+            font-size: 0.95rem;
+            margin-bottom: 1rem;
+        }
+
+        .skills {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 1rem;
+        }
+
+        .skill-item {
+            background: #f8f9fa;
+            padding: 1rem;
+            border-radius: 8px;
+            text-align: center;
+            border-bottom: 3px solid #667eea;
+        }
+
+        .skill-item h4 {
+            color: #667eea;
+            margin-bottom: 0.5rem;
+            font-size: 1rem;
+            font-weight: 600;
+        }
+
+        .skill-item p {
+            color: #555;
+            font-size: 0.95rem;
+        }
+
+        .certification {
+            background: #f0f4ff;
+            padding: 1.5rem;
+            border-radius: 8px;
+            border-left: 4px solid #667eea;
+            margin-bottom: 1rem;
+        }
+
+        .certification h3 {
+            color: #667eea;
+            margin-bottom: 0.5rem;
+            font-size: 1.2rem;
+        }
+
+        .certification p {
+            color: #555;
+            margin-bottom: 0.5rem;
+            font-size: 1rem;
+        }
+
+        .contact-links {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+
+        .contact-link {
+            display: inline-block;
+            background: #667eea;
+            color: white;
+            padding: 0.75rem 1.5rem;
+            border-radius: 5px;
+            text-decoration: none;
+            transition: background 0.3s ease;
+            font-weight: 500;
+        }
+
+        .contact-link:hover {
+            background: #764ba2;
+        }
+
+        footer {
+            background: rgba(0, 0, 0, 0.8);
+            color: white;
+            text-align: center;
+            padding: 2rem;
+            margin-top: 3rem;
+        }
+
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 1.8rem;
+            }
+
+            nav a {
+                display: block;
+                margin: 0.5rem 0;
+            }
+
+            section {
+                margin: 1rem 0;
+                padding: 1.5rem;
+            }
+
+            .info-row {
+                grid-template-columns: 1fr;
+                gap: 0.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Sunil Samtani</h1>
+        <p>Chartered Accountant | Financial Professional</p>
+    </header>
+
+    <nav>
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#skills">Skills</a>
+        <a href="#certification">Certification</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="container">
+        <!-- About Section -->
+        <section id="about">
+            <h2>Professional Profile</h2>
+            <div class="about-content">
+                <div class="info-row">
+                    <div class="info-label">Profession:</div>
+                    <div class="info-value">Chartered Accountant</div>
+                </div>
+                <div class="info-row">
+                    <div class="info-label">Experience:</div>
+                    <div class="info-value">3 Years</div>
+                </div>
+                <div class="info-row">
+                    <div class="info-label">Current Company:</div>
+                    <div class="info-value">Mukesh M Shah & Co.</div>
+                </div>
+                <p style="margin-top: 1.5rem;">Dedicated Chartered Accountant with 3 years of professional experience in audit, accounting, taxation, and enterprise resource management. Proficient in handling complex financial matters with expertise in Indian tax laws, GST compliance, and accounting systems. Proven track record of delivering accurate financial reporting and regulatory compliance.</p>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section id="experience">
+            <h2>Professional Experience</h2>
+            
+            <div class="experience-card">
+                <h3>Chartered Accountant</h3>
+                <div class="company">Mukesh M Shah & Co.</div>
+                <div class="duration">Current Position • 3 Years Experience</div>
+                <p>Responsible for audit engagements, financial statement preparation, income tax compliance, and GST registration/returns. Provide consulting services to clients for tax planning and financial management. Utilize SAP and Tally software for accounting operations and financial record management.</p>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills">
+            <h2>Professional Skills</h2>
+            <div class="skills">
+                <div class="skill-item">
+                    <h4>Audit</h4>
+                    <p>Financial audit, statutory audit, internal audit</p>
+                </div>
+                <div class="skill-item">
+                    <h4>Accounting</h4>
+                    <p>Financial reporting, bookkeeping, ledger management</p>
+                </div>
+                <div class="skill-item">
+                    <h4>Income Tax</h4>
+                    <p>Tax planning, ITR filing, tax compliance</p>
+                </div>
+                <div class="skill-item">
+                    <h4>GST</h4>
+                    <p>GST registration, returns filing, compliance</p>
+                </div>
+                <div class="skill-item">
+                    <h4>Tally</h4>
+                    <p>Accounting software, financial management</p>
+                </div>
+                <div class="skill-item">
+                    <h4>SAP</h4>
+                    <p>ERP management, financial modules</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Certification Section -->
+        <section id="certification">
+            <h2>Professional Certifications</h2>
+            
+            <div class="certification">
+                <h3>Chartered Accountant (CA) - Qualified</h3>
+                <p><strong>Examination Score:</strong> 60%</p>
+                <p>Successfully cleared the CA examination, demonstrating comprehensive knowledge in accounting, auditing, taxation, and corporate law. Recognized by the Institute of Chartered Accountants of India (ICAI).</p>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact">
+            <h2>Get In Touch</h2>
+            <p style="margin-bottom: 1.5rem;">Feel free to reach out for professional inquiries or consultations!</p>
+            <div class="contact-links">
+                <a href="mailto:sunil.samtani@example.com" class="contact-link">📧 Email</a>
+                <a href="https://github.com/sunilsamtani123" target="_blank" class="contact-link">🔗 GitHub</a>
+                <a href="https://linkedin.com/in/sunil-samtani" target="_blank" class="contact-link">💼 LinkedIn</a>
+                <a href="tel:+919876543210" class="contact-link">📱 Phone</a>
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Sunil Samtani. All rights reserved.</p>
+    </footer>
+</body>
+</html>
